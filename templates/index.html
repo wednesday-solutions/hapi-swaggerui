@@ -44,12 +44,11 @@
       }
 
       window.onload = function() {
-
         var url = window.location.search.match(/url=([^&]+)/);
         if (url && url.length > 1) {
             url = decodeURIComponent(url[1]);
         } else {
-            url = "{{{hapiSwagger.jsonPath}}}";
+            url = "{{jsonpath}}";
         }
 
         // pull validatorUrl string or null form server

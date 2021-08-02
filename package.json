@@ -48,7 +48,7 @@
   "dependencies": {
     "@hapi/boom": "^8.0.1",
     "@hapi/hoek": "^8.2.4",
-    "@hapi/joi": "^16.1.8",
+    "@hapi/joi": "^17.1.1",
     "handlebars": "^4.5.3",
     "http-status": "^1.0.1",
     "json-schema-ref-parser": "^6.1.0",
@@ -78,6 +78,7 @@
     "hapi-api-version": "^2.1.0",
     "hapi-auth-bearer-token": "^6.1.1",
     "hapi-auth-jwt2": "^8.0.0",
+    "hbs": "^4.1.2",
     "husky": "^3.0.0",
     "js2xmlparser": "^4.0.0",
     "jsonwebtoken": "^8.1.1",
